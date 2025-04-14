@@ -49,7 +49,3 @@ The application allows you to export data in multiple formats, providing flexibi
 
 2. Select the desired export via the export menu:
    ![Export menu](https://github.com/user-attachments/assets/cf03b357-9335-4941-b764-2e21ca6fb05f)
-
----
-
-Let me know if you'd like to add more details, such as screenshots or specific settings for export profiles!
