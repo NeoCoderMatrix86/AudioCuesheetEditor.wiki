@@ -50,3 +50,31 @@ The application allows you to export data in multiple formats, providing flexibi
 
 2. Select the desired export via the export menu:
    ![Export menu](https://github.com/user-attachments/assets/cf03b357-9335-4941-b764-2e21ca6fb05f)
+
+---
+
+## Importing Data
+
+The application supports the import of text-based data using the **Import View** mode. This feature provides flexibility in parsing and loading data that matches specific patterns or criteria.
+
+### Import View
+
+1. **Overview**:
+   - The **Import View** mode is designed to process and import structured or semi-structured text data.
+   - Data can be matched using either **regular expressions** or **simple expressions**, allowing for both complex and straightforward import scenarios.
+
+2. **Steps to Import Text Data**:
+   1. Switch to the **Import View** mode:
+![Import view](https://github.com/user-attachments/assets/bf6aaa38-0e2a-439d-abd8-f01488efb01a)
+
+   2. Load the text file or paste the content into the input area:
+![Loaded sample inputfile](https://github.com/user-attachments/assets/6747b057-76ff-41cd-acd7-793b62a79d53)
+
+   3. Define the matching rules:
+      - Use **regular expressions** for advanced pattern matching.
+      - Use **simple expressions** for basic matching.
+   4. Preview the matches inside the analysed content area.
+   5. Confirm the import to load the data into the application via Complete.
+
+
+By using the **Import View**, users can efficiently bring external data into the application, ensuring compatibility and accuracy through customizable matching rules.
