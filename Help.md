@@ -1,14 +1,12 @@
-# Help
-
 This section explains how to use the key features of the application, including opening files and exporting data.
 
-## Opening Files
+# Opening Files
 
 The application supports opening the following file types:
 - **Project files** (`*.ace`)
 - **Cue sheets** (`*.cue`)
 
-### Steps to Open Files
+## Steps to Open Files
 
 1. Navigate to the **File Menu** in the application:
    ![File menu](https://github.com/user-attachments/assets/4fb0d820-614c-41b5-bbde-332c8f8152da)
@@ -21,11 +19,11 @@ Once selected, the application will load and display the content of the file.
 
 ---
 
-## Exporting Files
+# Exporting Files
 
 The application allows you to export data in multiple formats, providing flexibility for different use cases and workflows.
 
-### Export Options
+## Export Options
 
 1. **Cuesheet File Export (`*.cue`)**
    - This option allows you to export the data as a cuesheet file, which is commonly used for organizing and referencing tracks or sections within audio projects.
@@ -43,7 +41,7 @@ The application allows you to export data in multiple formats, providing flexibi
      - **Footer**: Add closing remarks or summaries at the end of the file.
    - Placeholders can be selected and replaced dynamically with existing data during the export process.
 
-### Steps to Export Files
+## Steps to Export Files
 
 1. Navigate to the **File Menu** in the application:
    ![File menu](https://github.com/user-attachments/assets/4fb0d820-614c-41b5-bbde-332c8f8152da)
@@ -53,11 +51,11 @@ The application allows you to export data in multiple formats, providing flexibi
 
 ---
 
-## Importing Data
+# Importing Data
 
 The application supports the import of text-based data using the **Import View** mode. This feature provides flexibility in parsing and loading data that matches specific patterns or criteria.
 
-### Import View
+## Import View
 
 1. **Overview**:
    - The **Import View** mode is designed to process and import structured or semi-structured text data.
