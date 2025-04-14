@@ -14,6 +14,7 @@ The application supports opening the following file types:
    ![File menu](https://github.com/user-attachments/assets/4fb0d820-614c-41b5-bbde-332c8f8152da)
 
 2. Use the **Open File** option to browse and select the desired file:
+
    ![Open file](https://github.com/user-attachments/assets/1ef2cc5e-4a9f-4493-aa26-bb913ab17606)
 
 Once selected, the application will load and display the content of the file.
@@ -34,13 +35,13 @@ The application allows you to export data in multiple formats, providing flexibi
    - Save your current progress and settings in a project file format. 
    - Project files can be reopened later to continue working from the exact state they were saved.
 
-3. **Text-Based Export with Custom Profiles**
-   - Export your data as a customizable text file based on predefined or user-defined profiles.
-   - **Export Profiles**: These are templates that define the layout, formatting, and content of the exported text file. You can create multiple profiles for different use cases, such as:
-     - Detailed reports with metadata.
-     - Minimalist summaries for quick reference.
-     - Custom formats for integration into other tools or workflows.
-   - Profiles can be managed and selected directly within the export dialog, allowing for seamless customization.
+3. **Textfile Export with Export Profiles**
+   - Export your data as a text file using customizable export profiles.
+   - **Export Profiles**: These are templates that define the structure and content of the exported text file. Users can customize the following sections:
+     - **Header**: Define how the file should start, including any metadata or introductory text.
+     - **Body**: Specify how data records are formatted, including placeholders that are replaced by the actual data.
+     - **Footer**: Add closing remarks or summaries at the end of the file.
+   - Placeholders can be selected and replaced dynamically with existing data during the export process.
 
 ### Steps to Export Files
 
