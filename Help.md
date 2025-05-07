@@ -76,3 +76,11 @@ The application supports the import of text-based data using the **Import View**
 
 
 By using the **Import View**, users can efficiently bring external data into the application, ensuring compatibility and accuracy through customizable matching rules.
+
+# Settings
+
+![Settings dialog](https://github.com/user-attachments/assets/75a0c881-c969-4beb-be56-83271328c17a)
+
+## Time display format
+
+Using this setting you can customize how time spans are displayed in lists (e.g. begin, end, length of track in track list). This setting uses .NET Timespan format (see https://learn.microsoft.com/de-de/dotnet/standard/base-types/standard-timespan-format-strings). Default is empty.
