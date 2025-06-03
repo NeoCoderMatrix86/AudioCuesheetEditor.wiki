@@ -6,6 +6,12 @@ The application supports opening the following file types:
 - **Project files** (`*.ace`)
 - **Cue sheets** (`*.cue`)
 
+Samples (Save without .txt):
+
+[Sample_Project.ace](https://github.com/user-attachments/files/20572761/Sample_Project.ace.txt)
+
+[Sample_Cuesheet.cue](https://github.com/user-attachments/files/20572685/Sample_Cuesheet.cue.txt) 
+
 ## Steps to Open Files
 
 1. Navigate to the **File Menu** in the application:
