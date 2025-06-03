@@ -78,8 +78,7 @@ The application supports the import of text-based data using the **Import View**
 By using the **Import View**, users can efficiently bring external data into the application, ensuring compatibility and accuracy through customizable matching rules.
 
 # Settings
-
-![Settings dialog](https://github.com/user-attachments/assets/ebeb38c6-d024-4b87-bc5d-b651078215de)
+![Settings dialog](https://github.com/user-attachments/assets/ec3f72ea-2f14-4d27-831d-d785156e58ac)
 
 ## Time input format
 Using this setting you can customize how entered time spans are interpreted (e.g. begin, end, length of track in track list). For example using a format like `Minutes:Seconds` will format an entered value of 63:12 to be 01:03:12.
@@ -87,3 +86,6 @@ Using this setting you can customize how entered time spans are interpreted (e.g
 ## Time display format
 
 Using this setting you can customize how time spans are displayed in lists (e.g. begin, end, length of track in track list). This setting uses .NET Timespan format (see https://learn.microsoft.com/de-de/dotnet/standard/base-types/standard-timespan-format-strings). Default is empty.
+
+## Minimum Loglevel
+This setting can help to find problems in the application. Usually the loglevel should be Information and should not be changed, because this can reduce application performance.
