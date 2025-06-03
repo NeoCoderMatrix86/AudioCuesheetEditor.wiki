@@ -62,6 +62,14 @@ The application supports the import of text-based data using the **Import View**
    - Data can be matched using either **regular expressions** or **simple expressions**, allowing for both complex and straightforward import scenarios.
 
 2. **Steps to Import Text Data**:
+
+Sample input files:
+
+[Sample_Inputfile.txt](https://github.com/user-attachments/files/20572565/Sample_Inputfile.txt)
+
+[Sample_Inputfile2.txt](https://github.com/user-attachments/files/20572567/Sample_Inputfile2.txt)
+
+
    1. Switch to the **Import View** mode:
 ![Import view](https://github.com/user-attachments/assets/bf6aaa38-0e2a-439d-abd8-f01488efb01a)
 
