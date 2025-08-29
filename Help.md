@@ -66,6 +66,7 @@ The application supports the import of text-based data using the **Import View**
 1. **Overview**:
    - The **Import View** mode is designed to process and import structured or semi-structured text data.
    - Data can be matched using either **regular expressions** or **simple expressions**, allowing for both complex and straightforward import scenarios.
+   - There is the possibility to save import profiles for fast switch.
 
 2. **Steps to Import Text Data**:
 
@@ -80,11 +81,10 @@ Sample input files:
 ![Import view](https://github.com/user-attachments/assets/bf6aaa38-0e2a-439d-abd8-f01488efb01a)
 
    2. Load the text file or paste the content into the input area:
-![Loaded sample inputfile](https://github.com/user-attachments/assets/6747b057-76ff-41cd-acd7-793b62a79d53)
+![Loaded sample inputfile](https://github.com/user-attachments/assets/69f26bb0-4c38-4473-9663-81e12dce3ac3)
 
    3. Define the matching rules:
       - Use **regular expressions** for advanced pattern matching.
-      - Use **simple expressions** for basic matching.
    4. Preview the matches inside the analysed content area.
    5. Confirm the import to load the data into the application via Complete.
 
@@ -92,7 +92,7 @@ Sample input files:
 By using the **Import View**, users can efficiently bring external data into the application, ensuring compatibility and accuracy through customizable matching rules.
 
 # Settings
-![Settings dialog](https://github.com/user-attachments/assets/ec3f72ea-2f14-4d27-831d-d785156e58ac)
+![Settings dialog](https://github.com/user-attachments/assets/0b275f93-294f-4454-a832-ee6378b9ce05)
 
 ## Time input format
 Using this setting you can customize how entered time spans are interpreted (e.g. begin, end, length of track in track list). For example using a format like `Minutes:Seconds` will format an entered value of 63:12 to be 01:03:12.
