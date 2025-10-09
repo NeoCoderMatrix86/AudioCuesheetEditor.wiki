@@ -81,7 +81,8 @@ Sample input files:
 ![Import view](https://github.com/user-attachments/assets/bf6aaa38-0e2a-439d-abd8-f01488efb01a)
 
    2. Load the text file or paste the content into the input area:
-![Loaded sample inputfile](https://github.com/user-attachments/assets/69f26bb0-4c38-4473-9663-81e12dce3ac3)
+![Loaded sample inputfile](https://github.com/user-attachments/assets/64fa8f91-6f58-4f85-87ce-d81c1bbda625)
+
 
    3. Define the matching rules:
       - Use **regular expressions** for advanced pattern matching.
