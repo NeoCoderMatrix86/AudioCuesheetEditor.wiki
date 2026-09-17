@@ -5,6 +5,7 @@ This section explains how to use the key features of the application, including 
 The application supports opening the following file types:
 - **Project files** (`*.ace`)
 - **Cue sheets** (`*.cue`)
+- **Test files** (`*.txt`) (redirecting to import view)
 
 Samples (Save without .txt):
 
