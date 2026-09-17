@@ -45,11 +45,9 @@ The application allows you to export data in multiple formats, providing flexibi
 
 ## Steps to Export Files
 
-1. Navigate to the **File Menu** in the application:
-   ![File menu](https://github.com/user-attachments/assets/4fb0d820-614c-41b5-bbde-332c8f8152da)
-
-2. Select the desired export via the export menu:
-   ![Export menu](https://github.com/user-attachments/assets/cf03b357-9335-4941-b764-2e21ca6fb05f)
+1. Navigate to the **Export Menu** in the application:
+   ![Export menu](https://github.com/user-attachments/assets/dc98c222-5ff8-4d28-a6b7-42112b1aaf16)
+2. Select the desired export
 
 ---
 
