@@ -80,11 +80,9 @@ Sample input files:
    3. Define the matching rules:
       - Use **regular expressions** for advanced pattern matching.
    4. Press "Analyze" for analyzing the text and review of matching rules. Preview the matches inside the analysed content area.
-![Analyzed content](https://github.com/user-attachments/assets/ae134786-19f8-418d-b8f4-b33e6b0aebee)
-
+![Analyzed content](https://github.com/user-attachments/assets/06e3c816-79de-469b-9f37-57c0715cc81e)
 
    5. Confirm the import to load the data into the application via Complete.
-
 
 By using the **Import View**, users can efficiently bring external data into the application, ensuring compatibility and accuracy through customizable matching rules.
 
