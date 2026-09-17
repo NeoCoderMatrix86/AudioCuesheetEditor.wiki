@@ -71,14 +71,11 @@ Sample input files:
 
 [Sample_Inputfile2.txt](https://github.com/user-attachments/files/32334666/Sample_Inputfile2.txt)
 
-
    1. Switch to the **Import View** mode:
 ![Import view](https://github.com/user-attachments/assets/85d65a25-609c-4e0a-acb7-909dcae06327)
 
-
    2. Load the text file via "Upload file" or paste the content into the input area.
-![Loaded sample inputfile](https://github.com/user-attachments/assets/152d183a-598a-47ed-9145-a6aaef793100)
-
+![Loaded sample inputfile](https://github.com/user-attachments/assets/c7e557ab-b1b9-4375-b23d-be91a4bded75)
 
    3. Define the matching rules:
       - Use **regular expressions** for advanced pattern matching.
