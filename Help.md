@@ -73,7 +73,7 @@ Sample input files:
 
 
    1. Switch to the **Import View** mode:
-![Import view](https://github.com/user-attachments/assets/da43b6f1-7b46-4bf9-bdc3-52d75a7c88b7)
+![Import view](https://github.com/user-attachments/assets/85d65a25-609c-4e0a-acb7-909dcae06327)
 
 
    2. Load the text file via "Upload file" or paste the content into the input area.
