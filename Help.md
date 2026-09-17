@@ -9,9 +9,9 @@ The application supports opening the following file types:
 
 Samples (Save without .txt):
 
-[Sample_Project.ace](https://github.com/user-attachments/files/20572761/Sample_Project.ace.txt)
+[Sample_Project.ace](https://github.com/user-attachments/files/32334713/Sample_Project.ace.txt)
 
-[Sample_Cuesheet.cue](https://github.com/user-attachments/files/20572685/Sample_Cuesheet.cue.txt) 
+[Sample_Cuesheet.cue](https://github.com/user-attachments/files/32334727/Sample_Cuesheet.cue.txt)
 
 ## Steps to Open Files
 
@@ -67,9 +67,9 @@ The application supports the import of text-based data using the **Import View**
 
 Sample input files:
 
-[Sample_Inputfile.txt](https://github.com/user-attachments/files/20572565/Sample_Inputfile.txt)
+[Sample_Inputfile.txt](https://github.com/user-attachments/files/32334663/Sample_Inputfile.txt)
 
-[Sample_Inputfile2.txt](https://github.com/user-attachments/files/20572567/Sample_Inputfile2.txt)
+[Sample_Inputfile2.txt](https://github.com/user-attachments/files/32334666/Sample_Inputfile2.txt)
 
 
    1. Switch to the **Import View** mode:
