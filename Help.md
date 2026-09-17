@@ -14,8 +14,8 @@ Samples (Save without .txt):
 
 ## Steps to Open Files
 
-1. Navigate to the **File Menu** in the application:
-   ![File menu](https://github.com/user-attachments/assets/4fb0d820-614c-41b5-bbde-332c8f8152da)
+1. Navigate to the **More menu** in the application (indicated by three dots):
+   ![More menu](https://github.com/user-attachments/assets/60d62a17-d54f-47b6-b5b8-74ad43fd8fe4)
 
 Once selected, the application will load and display the content of the file.
 
