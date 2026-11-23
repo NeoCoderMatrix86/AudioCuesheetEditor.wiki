@@ -9,9 +9,9 @@ The application supports opening the following file types:
 
 Samples (Save without .txt):
 
-[Sample_Project.ace](https://github.com/user-attachments/files/32334713/Sample_Project.ace.txt)
+[Sample_Project.ace](https://github.com/user-attachments/files/35270426/Sample_Project.ace.txt)
 
-[Sample_Cuesheet.cue](https://github.com/user-attachments/files/32334727/Sample_Cuesheet.cue.txt)
+[Sample_Cuesheet.cue](https://github.com/user-attachments/files/35270405/Sample_Cuesheet.cue.txt)
 
 ## Steps to Open Files
 
