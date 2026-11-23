@@ -93,11 +93,11 @@ By using the **Import View**, users can efficiently bring external data into the
 ![Settings dialog](https://github.com/user-attachments/assets/0b275f93-294f-4454-a832-ee6378b9ce05)
 
 ## Time input format
-Using this setting you can customize how entered time spans are interpreted (e.g. begin, end, length of track in track list). For example using a format like `Minutes:Seconds` will format an entered value of 63:12 to be 01:03:12.
+Using this setting you can customize how entered time spans are interpreted (e.g. begin, finish, length of track in track list). For example using a format like `Minutes:Seconds` will format an entered value of 63:12 to be 01:03:12.
 
 ## Time display format
 
-Using this setting you can customize how time spans are displayed in lists (e.g. begin, end, length of track in track list). This setting uses .NET Timespan format (see https://learn.microsoft.com/de-de/dotnet/standard/base-types/standard-timespan-format-strings). Default is empty.
+Using this setting you can customize how time spans are displayed in lists (e.g. begin, finish, length of track in track list). This setting uses .NET Timespan format (see https://learn.microsoft.com/de-de/dotnet/standard/base-types/standard-timespan-format-strings). Default is empty.
 
 ## Minimum Loglevel
 This setting can help to find problems in the application. Usually the loglevel should be Information and should not be changed, because this can reduce application performance.
