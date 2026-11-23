@@ -16,7 +16,7 @@ Samples (Save without .txt):
 ## Steps to Open Files
 
 1. Navigate to the **More menu** in the application (indicated by three dots):
-   ![More menu](https://github.com/user-attachments/assets/60d62a17-d54f-47b6-b5b8-74ad43fd8fe4)
+   ![More menu](https://github.com/user-attachments/assets/f4d91df4-b550-48b1-ab66-57f9bd3538ee)
 
 Once selected, the application will load and display the content of the file.
 
@@ -72,15 +72,18 @@ Sample input files:
 [Sample_Inputfile2.txt](https://github.com/user-attachments/files/32334666/Sample_Inputfile2.txt)
 
    1. Switch to the **Import View** mode:
-![Import view](https://github.com/user-attachments/assets/85d65a25-609c-4e0a-acb7-909dcae06327)
+![Import view](https://github.com/user-attachments/assets/0f52ccee-9aae-49c1-aafb-75b9510b7025)
+
 
    2. Load the text file via "Upload file" or paste the content into the input area.
-![Loaded sample inputfile](https://github.com/user-attachments/assets/c7e557ab-b1b9-4375-b23d-be91a4bded75)
+![Loaded sample inputfile](https://github.com/user-attachments/assets/b03ca47d-9aef-4b57-a4e1-8a6bdf50b0e3)
+
 
    3. Define the matching rules:
       - Use **regular expressions** for advanced pattern matching.
    4. Press "Analyze" for analyzing the text and review of matching rules. Preview the matches inside the analysed content area.
-![Analyzed content](https://github.com/user-attachments/assets/06e3c816-79de-469b-9f37-57c0715cc81e)
+![Analyzed content](https://github.com/user-attachments/assets/32d781ea-e118-4d6a-878e-42232b31b18e)
+
 
    5. Confirm the import to load the data into the application via Complete.
 
